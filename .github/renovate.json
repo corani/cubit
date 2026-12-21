@@ -39,9 +39,9 @@
       "dependencyDashboardApproval": true
     }
   ],
-  "dependencyDashboardLabels": [
-    "renovate"
-  ],
+  "dependencyDashboard": {
+    "labels": ["renovate"]
+  },
   "prConcurrentLimit": 2,
   "automergeType": "pr",
   "platformAutomerge": true,
